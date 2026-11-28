@@ -1,0 +1,51 @@
+Vehicle_ID,Brand,Model,Vehicle_Type,Fuel_Type,Transmission,Hourly_Rate,Daily_Rate,Status
+VH101,pulsar,150,Bike,Petrol,Manual,80.0,650.0,Maintenance
+VH102,Activa,5G,Bike,Petrol,Manual,60.0,500.0,Available
+VH103,Royal Enfield,Hunter 350,Bike,Petrol,Manual,100.0,800.0,Available
+VH104,hero,splendor plus,Bike,Petrol,Manual,40.0,650.0,Available
+VH105,honda,shine 125,Bike,Petrol,Manual,50.0,750.0,Available
+VH106,tvs,apache rtr 160,Bike,Petrol,Manual,65.0,950.0,Available
+VH107,yamaha,FZ-s FI,Bike,Petrol,Manual,70.0,1000.0,Available
+VH108,Royal Enfield,Classic 350,Bike,Petrol,Manual,110.0,1600.0,Available
+VH109,KTM,Duke 200,Bike,Petrol,120,120.0,1800.0,Available
+VH110,KTM,RC 390,Bike,Petrol,Manual,180.0,2600.0,Available
+VH111,Bajaj,Dominar 400,Bike,Petrol,Manual,150.0,2200.0,Available
+VH112,Suzuki,Gixxer SF 250,Bike,Petrol,Manual,130.0,1900.0,Available
+VH113,Yamaha,R15 V4,Bike,Petrol,Manual,130.0,1900.0,Available
+VH114,TVS,Ronin,Bike,Petrol,Manual,95.0,1400.0,Available
+VH115,Ola,Roadster X,Bike,Electric,Automatic,90.0,1300.0,Available
+VH116,Revolt,RV 400,Bike,Electric,Automatic,100.0,1450.0,Available
+VH117,Honda,Activa 6G,Scooter,Petrol,Manual,30.0,550.0,Available
+VH118,TVS,Jupiter 125,Scooter,Petrol,Manual,40.0,600.0,Available
+VH119,Suzuki,Access 125,Scooter,Petrol,Manual,40.0,600.0,Available
+VH120,Ather,450X,Scooter,Electric,Automatic,70.0,1000.0,Available
+VH121,TVS,iQube,Scooter,Electric,Automatic,60.0,950.0,Available
+VH122,Bajaj,Pulsar N250,Bike,Petrol,Manual,90.0,1350.0,Available
+VH123,Hero,Xtreme 160R,Bike,Petrol,Manual,75.0,1100.0,Available
+VH124,Yamaha,MT-15 V2,Bike,Petrol,Manual,115.0,1700.0,Available
+VH125,Royal Enfield,Meteor 350,Bike,Petrol,Manual,115.0,1650.0,Available
+VH126,Suzuki,Burgman Street 125,Scooter,Petrol,Manual,45.0,700.0,Available
+VH127,Maruti Suzuki,Alto K10,Car,Petrol,Manual,75.0,1400.0,Available
+VH128,Maruti Suzuki,Swift,Car,Petrol,Manual,95.0,1800.0,Available
+VH129,Maruti Suzuki,Baleno,Car,Petrol,Automatic,110.0,2100.0,Available
+VH130,Hyundai,Grand i10 Nios,Car,Petrol,Manual,90.0,1700.0,Available
+VH131,Hyundai,i20,Car,Petrol,Manual,120.0,2300.0,Available
+VH132,Tata,Tiago,Car,Petrol,Manual,85.0,1600.0,Available
+VH133,Tata,Tiago EV,Car,Electric,Automatic,110.0,2100.0,Available
+VH134,Toyota,Glanza,Car,Petrol,Manual,100.0,1900.0,Available
+VH135,Maruti Suzuki,Dzire,Car,Petrol,Manual,110.0,110.0,Available
+VH136,Honda,Amaze,Car,Petrol,Manual,125.0,2400.0,Available
+VH137,Honda,City,Car,Petrol,Manual,170.0,3200.0,Available
+VH138,Hyundai,Verna,Cae,Petrol,Automatic,165.0,3100.0,Available
+VH139,Skoda,Slavia,Car,Petrol,Automatic,180.0,3400.0,Available
+VH140,Maruti Suzuki,Brezza,Suv,Petrol,Automatic,150.0,3800.0,Available
+VH141,Tata,Nexon,Suv,Petrol,Manual,145.0,2700.0,Available
+VH142,Tata,Nexon EV,Suv,Electric,Automatic,175.0,3300.0,Available
+VH143,Hyundai,Venue,Suv,Petrol,Automatic,155.0,2900.0,Available
+VH144,Hyundai,Creta,Suv,Petrol,Automatic,190.0,3900.0,Available
+VH145,Kia,Seltos,Suv,Petrol,Automatic,200.0,3800.0,Available
+VH146,Mahindra,Thar,Suv,Diesel,Manual,230.0,4300.0,Available
+VH147,Mahindra,Scorpio-N,Suv,Diesel,Manual,240.0,4500.0,Available
+VH148,Mahindra,XUV700,Suv,Petrol,Automatic,250.0,4700.0,Available
+VH149,Toyota,Fortuner,Suv,Suv,Automatic,400.0,7500.0,Available
+VH150,Toyota,Innova Crysta,Suv,Diesel,Automatic,280.0,5200.0,Available

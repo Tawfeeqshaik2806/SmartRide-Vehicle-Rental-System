@@ -1,0 +1,3 @@
+Rental_ID,Customer_ID,Vehicle_ID,Rental_Type,Duration,Start_Time,Expected_Return,Rental_Amount,Late_Fine,Damage_Fine,Discount,Total_Amount,Status
+RN101,CU101,VH150,Hourly,2.0,2026-11-27 17:25:48,2026-11-27 19:25:48,560.0,0.0,0.0,56.0,504.0,Completed
+RN102,CU102,VH101,Daily,10.0,2026-11-27 21:00:23,2026-12-07 21:00:23,6500.0,0.0,3000.0,650.0,8850.0,Completed
